@@ -2,3 +2,4 @@ helloworld_node:
   ros__parameters:
     log_level: INFO
     loop_freq: 10.0
+    loop_freqes: 50.0
